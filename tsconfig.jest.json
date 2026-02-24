@@ -1,0 +1,10 @@
+{
+  "extends": "./tsconfig.json",    // Inherit everything
+  "compilerOptions": {
+    "rootDir": "./"                // Expand the root so 'tests' is included
+  },
+  "include": [
+    "src/**/*", 
+    "tests/**/*"                   // Now TS sees your tests!
+  ]
+}
